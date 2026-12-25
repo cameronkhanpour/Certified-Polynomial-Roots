@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite this software when you use the solver, benchmarks, or Lean proofs."
+type: software
+title: Certified Polynomial Roots
+authors:
+  - family-names: Khanpour
+    given-names: Cameron
+    affiliation: School of Electrical and Computer Engineering, Georgia Institute of Technology
+repository-code: "https://github.com/cameronkhanpour/Certified-Polynomial-Roots"
+abstract: >-
+  Compute all roots of a polynomial and certify the backward error of
+  the complete factorization under every positive rescaling of the variable.
+keywords:
+  - polynomial roots
+  - backward error
+  - numerical linear algebra
+  - Lean

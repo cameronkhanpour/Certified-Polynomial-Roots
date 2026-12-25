@@ -1,0 +1,30 @@
+name: Lean proofs
+
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'lean/**'
+      - '.github/workflows/lean.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  proofs:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: lean
+          auto-config: false
+          use-mathlib-cache: true
+          build: true
+          build-args: CertifiedRoots
+      - name: Audit dependencies of the formal results
+        working-directory: lean
+        run: lake env lean Audit.lean

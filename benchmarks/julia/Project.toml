@@ -1,0 +1,4 @@
+[deps]
+FastPolynomialRoots = "1563e8c5-a255-588c-b09d-21601517bb22"
+PolynomialRoots = "3a141323-8675-5d76-9d11-e1df1406c778"
+Polynomials = "f27b6e38-b328-58d1-80ce-0feddd5e7a45"

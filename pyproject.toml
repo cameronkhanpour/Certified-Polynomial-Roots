@@ -1,0 +1,79 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "certified-polynomial-roots"
+version = "0.1.dev0"
+description = "Compute polynomial roots with a certificate for the complete factorization"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Cameron Khanpour" }]
+dependencies = ["numpy", "scipy", "mpmath", "python-flint>=0.9.0"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+replay = ["numpy==1.24.3", "scipy==1.11.1", "python-flint==0.9.0"]
+
+[project.urls]
+Repository = "https://github.com/cameronkhanpour/Certified-Polynomial-Roots"
+
+[tool.setuptools]
+package-dir = {"" = "benchmarks"}
+packages = ["certified_roots", "certified_roots.split"]
+py-modules = [
+    "accurate",
+    "adaptive_roots",
+    "annular",
+    "chart_cover",
+    "checked_solve",
+    "circle_check",
+    "dual_roots",
+    "dyadic_arithmetic",
+    "dyadic_audit",
+    "dyadic_balance",
+    "dyadic_bit_audit",
+    "dyadic_bit_charts",
+    "dyadic_bit_transform",
+    "dyadic_cells",
+    "dyadic_depth",
+    "dyadic_disks",
+    "dyadic_exclusions",
+    "dyadic_logarithm",
+    "dyadic_modes",
+    "dyadic_modular",
+    "dyadic_moments",
+    "dyadic_pascal",
+    "dyadic_points",
+    "dyadic_preset",
+    "dyadic_refine",
+    "dyadic_restart",
+    "dyadic_rings",
+    "dyadic_solver",
+    "dyadic_transform",
+    "dyadic_trial",
+    "exact_factors",
+    "finite_charts",
+    "five_stage",
+    "forward_check",
+    "local_bits",
+    "local_isolation",
+    "local_recovery",
+    "micro_roots",
+    "ordered_keys",
+    "packed_check",
+    "perturbation",
+    "product_tree",
+    "pwpoly_compare",
+    "real_roots",
+    "recovery",
+    "regularize",
+    "select_roots",
+    "structured_roots",
+    "uniform_roots",
+    "uniform_rows",
+    "verify_roots",
+]
+
+[tool.setuptools.package-data]
+certified_roots = ["*.cl", "*.h", "*.c", "split/*.c", "split/*.h"]

@@ -1,0 +1,41 @@
+# Native libraries and local runs
+build/
+tmp/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+*.egg-info/
+dist/
+
+# Lean
+lean/.lake/
+
+# Manuscripts are distributed separately
+paper/
+output/
+*.pdf
+*.zip
+*.tex
+*.sty
+*.bib
+*.bbl
+*.aux
+*.blg
+*.synctex.gz
+
+# Desktop and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
